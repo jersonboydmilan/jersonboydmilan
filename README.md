@@ -52,9 +52,9 @@ An open registry of fully specified AI agent skills, with taxonomy, canonical sc
 </td>
 <td width="50%" valign="top">
 
-**[QUANTUM-CUDA](https://github.com/jersonboydmilan/QUANTUM-CUDA)**<br>
-The analysis, runnable verification, and patches behind my CUDA-Q contributions. Every claim is checked against what CUDA-Q actually executes, not transcribed from comments.<br>
-<sub>Python · quantum computing</sub>
+**[weil-harness](https://github.com/jersonboydmilan/Riemann-Hypothesis-On-the-Number-of-Primes-Less-Than-a-Given-Magnitude-)**<br>
+A validated high-precision implementation of the Weil explicit formula, with an independent cross-check and a record of four numerical findings that looked real and turned out to be artifacts. It makes no claim about the Riemann Hypothesis.<br>
+<sub>Python · number theory</sub>
 
 </td>
 </tr>
