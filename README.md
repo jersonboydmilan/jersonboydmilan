@@ -21,6 +21,8 @@ I build agent systems that can act with real capability **without** handing the 
 
 Filed at the CUDA-Q architect's request: Python bridge bugs [#5646](https://github.com/NVIDIA/cuda-quantum/issues/5646) and [#5647](https://github.com/NVIDIA/cuda-quantum/issues/5647), the latter now fixed on `main`.
 
+Every CUDA-Q contribution is written up in **[QUANTUM-CUDA](https://github.com/jersonboydmilan/QUANTUM-CUDA)**, with the verification scripts and patches needed to rerun it against the real `cudaq` runtime.
+
 ---
 
 ### Featured projects
