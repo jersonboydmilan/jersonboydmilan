@@ -52,13 +52,15 @@ An open registry of fully specified AI agent skills, with taxonomy, canonical sc
 </td>
 <td width="50%" valign="top">
 
-**[weil-harness](https://github.com/jersonboydmilan/Riemann-Hypothesis-On-the-Number-of-Primes-Less-Than-a-Given-Magnitude-)**<br>
-A validated high-precision implementation of the Weil explicit formula, with an independent cross-check and a record of four numerical findings that looked real and turned out to be artifacts. It makes no claim about the Riemann Hypothesis.<br>
-<sub>Python · number theory</sub>
+**[QAI Exchange](https://github.com/jersonboydmilan/qai-exchange)**<br>
+Open research on verifiable delegated computation across classical, AI and quantum services, expressed as a profile of in-toto/SLSA, IETF RATS and SCITT. Safety properties model-checked in TLA+ against a malicious executor (small bounds); 7 of 7 mutants caught. Phase 0, nothing implemented; independent review wanted.<br>
+<sub>TLA+ · CDDL · supply-chain security</sub>
 
 </td>
 </tr>
 </table>
+
+<sub>Also: <a href="https://github.com/jersonboydmilan/Riemann-Hypothesis-On-the-Number-of-Primes-Less-Than-a-Given-Magnitude-">weil-harness</a>, a validated high-precision implementation of the Weil explicit formula that records four numerical findings which turned out to be artifacts. It makes no claim about the Riemann Hypothesis.</sub>
 
 ---
 
@@ -86,10 +88,11 @@ A validated high-precision implementation of the Weil explicit formula, with an 
 ### Now
 
 - Designing **authority boundaries** for agents: deny-by-default policy, non-transitive delegation, tamper-evident audit.
+- Researching **verifiable delegated computation**: evidence a third party can check offline, without trusting the operator.
 - Contributing to **NVIDIA CUDA-Q**: docs and Python bridge fixes, each verified against the real runtime.
 - Exploring **Physical AI** data pipelines and agent tooling.
 
-`Agent authority & permission boundaries` · `Multi-agent governance` · `Skill composition` · `Physical AI` · `Local-first AI`
+`Agent authority & permission boundaries` · `Verifiable computation` · `Multi-agent governance` · `Skill composition` · `Physical AI` · `Local-first AI`
 
 ---
 
