@@ -29,6 +29,15 @@ Every CUDA-Q contribution is written up in **[QUANTUM-CUDA](https://github.com/j
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+**[secondmove](https://github.com/jersonboydmilan/secondmove)**<br>
+How much attack budget does a prompt-injection defense really buy once the attacker adapts? A local, reproducible arena: sandboxed tool-using agents, static and adaptive attackers (blackbox and defense-aware), six defenses against an undefended baseline, and a per-episode canary that must actually reach an attacker sink to count. No LLM judge. The first leaderboard (`qwen2.5`, `qwen3:8b`) is running now; results will be published as measured.<br>
+<sub>Python · Ollama · prompt injection · adaptive attacks</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Sentinel](https://github.com/jersonboydmilan/Sentinel)**<br>
@@ -89,12 +98,13 @@ Open research on verifiable delegated computation across classical, AI and quant
 
 ### Now
 
+- Measuring **prompt-injection defenses under adaptive attack** with [secondmove](https://github.com/jersonboydmilan/secondmove): a canary is the ground truth, not an LLM judge.
 - Designing **authority boundaries** for agents: deny-by-default policy, non-transitive delegation, tamper-evident audit.
 - Researching **verifiable delegated computation**: evidence a third party can check offline, without trusting the operator.
 - Contributing to **NVIDIA CUDA-Q**: docs and Python bridge fixes, each verified against the real runtime.
 - Exploring **Physical AI** data pipelines and agent tooling.
 
-`Agent authority & permission boundaries` · `Verifiable computation` · `Multi-agent governance` · `Skill composition` · `Physical AI` · `Local-first AI`
+`Agent authority & permission boundaries` · `Prompt-injection evaluation` · `Verifiable computation` · `Multi-agent governance` · `Skill composition` · `Physical AI` · `Local-first AI`
 
 ---
 
