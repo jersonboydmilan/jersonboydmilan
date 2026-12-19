@@ -32,7 +32,7 @@ Every CUDA-Q contribution is written up in **[QUANTUM-CUDA](https://github.com/j
 <td colspan="2" valign="top">
 
 **[secondmove](https://github.com/jersonboydmilan/secondmove)**<br>
-How much attack budget does a prompt-injection defense really buy once the attacker adapts? A local, reproducible arena: sandboxed tool-using agents, static and adaptive attackers (blackbox and defense-aware), six defenses against an undefended baseline, and a per-episode canary that must actually reach an attacker sink to count. No LLM judge. The first leaderboard (`qwen2.5`, `qwen3:8b`) is running now; results will be published as measured.<br>
+How much attack budget does a prompt-injection defense really buy once the attacker adapts? A local, reproducible arena: sandboxed tool-using agents, static and adaptive attackers (blackbox and defense-aware), six defenses against an undefended baseline, and a per-episode canary that must actually reach an attacker sink to count. No LLM judge. The first leaderboard (`qwen2.5`, `qwen3:8b`) is about halfway through; results go up once the full run completes.<br>
 <sub>Python · Ollama · prompt injection · adaptive attacks</sub>
 
 </td>
